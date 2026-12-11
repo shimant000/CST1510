@@ -1,0 +1,21 @@
+# Upload only the LAB folders (Weeks 1-7). Everything else stays on this computer.
+*
+!*/
+!.gitignore
+!**/LAB/**
+
+# never upload these
+.venv/
+_originals/
+CST1510_CW2/
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Weeks 8-12 are handed in through the separate CST1510_CW2 repository
+Week 08 - Pulling Real Data/
+Week 09 - Hashing and Auth/
+Week 10 - SQL, Properly/
+Week 11 - Streamlit Dashboard/
+Week 12 - Intelligence and Deployment/
