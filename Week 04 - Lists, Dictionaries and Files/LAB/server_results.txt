@@ -1,0 +1,5 @@
+srv-01,OK
+srv-02,WARNING
+srv-03,OVER LIMIT
+web-01,OK
+db-01,WARNING
