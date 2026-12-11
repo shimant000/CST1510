@@ -6,7 +6,7 @@ Name  :  Showmik Dash Shimanto (M01134728)
 Lane  :  IT
 Date  :  2026-12-11
 
-Run it:   python template.py
+Run it from inside this LAB folder:   python template.py
 """
 
 import pandas as pd
