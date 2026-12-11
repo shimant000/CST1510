@@ -1,0 +1,5 @@
+  Srv-01 , used=87 , total=120
+SRV-02,USED=110,TOTAL=120
+   srv-03 ,used = 125, total=120   
+Web-01,  used=40,total=250
+ DB-01 , Used=480 , Total=500
