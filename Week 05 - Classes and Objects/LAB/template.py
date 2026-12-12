@@ -11,6 +11,8 @@ Run it from inside this LAB folder:   python template.py
 
 
 class Record:
+    over_limit_count = 0    # class-level: shared by every Record
+
     def __init__(self, label, value, limit):
         """Store the hostname, GB used and GB total."""
         self.label = label
@@ -39,12 +41,11 @@ def load_records(path):
 
 
 records = load_records("servers.txt")
-over_count = 0
 
 for record in records:
     status = record.status()
     if status == "OVER LIMIT":
-        over_count += 1
+        Record.over_limit_count += 1
 
     print()
     print("=" * 34)
@@ -55,4 +56,4 @@ for record in records:
     print(f"  Status      : {status:>10}")
     print("=" * 34)
 
-print("OVER LIMIT count:", over_count)
+print("OVER LIMIT count:", Record.over_limit_count)
